@@ -4,7 +4,7 @@ published: 2022-09-13
 tags: [Kioku]
 category: Recording
 draft: false
-description: 不过，虽然是小游戏，年仅八九岁的 Tascota 毫不畏惧。
+#description: 不过，虽然是小游戏，年仅八九岁的 Tascota 毫不畏惧。
 license:
   source: https://www.bilibili.com/read/cv18563750
 ---
@@ -39,7 +39,7 @@ license:
 
 车队里的大家，日常也就是在这款游戏里偶尔一起玩玩，而最多的当属是赛车了。大部分时间，大家都把赛道固定在第二张地图中的“一圈”。车队里的大家都对于以更快的速度跑完这一圈有着极大的热诚。
 
-![划白线的就是其中的“一圈”](https://i.vgy.me/dMAxiV.png)
+![划白线的就是其中的“一圈” w-50%](/images/car.webp)
 
 不管是作为观众、解说员或者是选手，至少每个人都为此而兴奋和快乐。
 
