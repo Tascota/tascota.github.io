@@ -18,7 +18,7 @@ export interface FriendItem {
 export const friendsData: FriendItem[] = [
 	{
 		id: 1,
-		title: "HYACG",
+		title: "幻翼动漫社",
 		imgurl: "/images/hyacg.png",
 		desc: "以漫之名，扬幻之翼",
 		siteurl: "https://hyacg.net/",

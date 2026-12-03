@@ -98,7 +98,7 @@ export const ja: Translation = {
 	[Key.devicesBanner]: "日常的に使用しているデバイス・作業環境・愛用品。",
 	[Key.devicesCounts]: "件のデバイス",
 	[Key.devicesNoResults]: "一致するデバイスが見つかりません",
-	[Key.devicesSearchPlaceholder]: "名前・ブランド・スペックで検索...",
+	[Key.devicesSearchPlaceholder]: "名前・ブランド・スペックで検索…",
 	[Key.devicesCategoryLabel]: "デバイスカテゴリ",
 	[Key.devicesStatusActive]: "メイン使用中",
 	[Key.devicesStatusBackup]: "サブ・予備",
@@ -111,7 +111,7 @@ export const ja: Translation = {
 	[Key.gamesBanner]: "プレイ中のゲーム——カプセル画像、評価、プレイ時間と短評。",
 	[Key.gamesCounts]: "本",
 	[Key.gamesNoResults]: "条件に一致するゲームはありません",
-	[Key.gamesSearchPlaceholder]: "タイトル、開発元、ジャンルで検索...",
+	[Key.gamesSearchPlaceholder]: "タイトル、開発元、ジャンルで検索…",
 	[Key.gamesCategoryLabel]: "ゲームカテゴリー",
 	[Key.gamesStatusPlaying]: "プレイ中",
 	[Key.gamesStatusCompleted]: "クリア",
@@ -199,7 +199,7 @@ export const ja: Translation = {
 
 	[Key.comments]: "コメント",
 	[Key.commentsEditor]: "コメント本文",
-	[Key.commentsLoading]: "コメントを読み込み中...",
+	[Key.commentsLoading]: "コメントを読み込み中…",
 	[Key.commentsLoadFailed]: "コメントの読み込みに失敗しました",
 	[Key.commentsRequiresJavaScript]:
 		"コメントを表示するには JavaScript を有効にしてください",
@@ -281,7 +281,7 @@ export const ja: Translation = {
 	[Key.musicShowPlaylist]: "プレイリストを表示",
 	[Key.musicHidePlaylist]: "プレイリストを非表示",
 	[Key.musicEmpty]: "プレイリストに曲がありません",
-	[Key.musicLoading]: "音楽を読み込み中...",
+	[Key.musicLoading]: "音楽を読み込み中…",
 	[Key.musicNotRequested]: "まだ要求されていません",
 	[Key.musicNowPlaying]: "再生中: {title}",
 	[Key.musicErrorEmptyPlaylist]: "プレイリストが空です。",
@@ -347,7 +347,7 @@ export const ja: Translation = {
 	[Key.shareArticleDescription]:
 		"この記事が役に立ったときは、ぜひ他の人に共有してください！",
 	[Key.generateSharePoster]: "シェアカードを生成",
-	[Key.generatingSharePoster]: "シェアカードを生成中...",
+	[Key.generatingSharePoster]: "シェアカードを生成中…",
 	[Key.sharePosterPreviewAlt]: "「{title}」のシェアカードプレビュー",
 	[Key.downloadSharePoster]: "画像を保存",
 	[Key.sharePosterFailed]:
