@@ -4,8 +4,9 @@ published: 2024-02-05
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/332665
 #description:
+license:
+  source: https://bgm.tv/blog/332665
 ---
 
 # ~~disjoint~~

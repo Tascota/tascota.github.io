@@ -4,8 +4,8 @@ published: 2024-08-13
 tags: [Historiae]
 category: Studying
 draft: false
-sourceLink: https://www.zhihu.com/column/c_1782010496494354434
-lang: ja-JP
+license:
+  source: https://www.zhihu.com/column/c_1782010496494354434
 ---
 
 <section id="prologue" lang="zh-CN">
@@ -1694,4 +1694,4 @@ lang: ja-JP
 
 > 2024-03-31 - 08-13
 > <br>
-> Added in v1.2, 2024-08-14
+> Added in v1.2, 2024-08-14.

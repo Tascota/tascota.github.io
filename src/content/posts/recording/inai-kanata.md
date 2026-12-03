@@ -4,8 +4,9 @@ published: 2024-12-08
 tags: [Kokoromochi]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv40029566
 #description:
+license:
+  source: https://www.bilibili.com/read/cv40029566
 ---
 
 这个想法是在考试前晚发呆时想到的。

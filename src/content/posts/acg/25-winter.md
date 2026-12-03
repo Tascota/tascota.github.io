@@ -4,8 +4,9 @@ published: 2025-05-30
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/355349
 #description:
+license:
+  source: https://bgm.tv/blog/355349
 ---
 
 Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年了，其实早就感觉应该开始做些比较系统的总结了。虽然标注的大部分都是音乐，而我现在虽然学了些乐理的皮毛，但也还不会鉴赏音乐，于是就总结下追番好了。特别的部分是加上了对相关 anisong 的一些随意吐槽。总之因此，遂在今年夏季新番放送前，紧急赶制冬季漫谈。

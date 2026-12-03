@@ -4,8 +4,9 @@ published: 2026-07-09
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/376569
 #description:
+license:
+  source: https://bgm.tv/blog/376569
 ---
 
 就那样吧。只追完了 4 部。

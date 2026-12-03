@@ -4,8 +4,9 @@ published: 2026-07-16
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/376999
 #description:
+license:
+  source: https://bgm.tv/blog/376999
 ---
 
 > 本文是给本校FOTAKU杂志的投稿。

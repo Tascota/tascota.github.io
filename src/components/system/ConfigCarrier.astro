@@ -1,0 +1,18 @@
+---
+import { resolveTextureOptions, siteConfig } from "@/config";
+
+const textureOptions = resolveTextureOptions();
+---
+
+<div
+	id="config-carrier"
+	data-wallpaper-mode={siteConfig.wallpaperMode.defaultMode}
+	data-palette={siteConfig.themeColor.palette}
+	{...(textureOptions.enable
+		? {
+				"data-texture-preset": textureOptions.defaultPreset,
+				"data-texture-opacity": textureOptions.defaultOpacity,
+			}
+		: {})}
+>
+</div>

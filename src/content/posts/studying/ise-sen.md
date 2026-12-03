@@ -4,7 +4,8 @@ published: 2026-05-20
 tags: [Geographiae]
 category: Studying
 draft: false
-sourceLink: https://zhuanlan.zhihu.com/p/2040225467286951887
+license:
+  source: https://zhuanlan.zhihu.com/p/2040225467286951887
 ---
 
 在三重县，龟山、四日市与津三座城市之间，存在着一个呈三角形的铁路网。

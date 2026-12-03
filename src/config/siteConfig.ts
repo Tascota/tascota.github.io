@@ -1,231 +1,224 @@
-import type { SiteConfig } from "../types/config";
+import type { ColorPalette, SiteConfig } from "@/types/config";
+import type {
+	ResolvedTextureOptions,
+	TextureConfig,
+} from "@/types/textureConfig";
+import { withUserConfig } from "../utils/config-overlay.ts";
 
-// 定义站点语言
-const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
+/**
+ * 站点核心配置：标题 / 语言 / 主题色（HCT 动态配色）/ 横幅 / 目录 / 进度条 / favicon。
+ * 类型见 src/types/config.ts。
+ */
+export const siteConfig: SiteConfig = withUserConfig("site", {
+	site: "https://tascota.github.io/",
+	base: "/",
+	title: "Cotaspace",
+	subtitle: "Tascota 的网站",
+	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
+	topAppBar: {
+		contentAlign: "center",
+	},
+	// 显示设置面板控制：配置各项前端切换项的可见性（默认全部开启）。
+	displaySettings: {
+		palette: true, // 是否展示配色方案（Shirone 原版 / Mizuki）切换
+		colorStyle: true, // 是否展示配色风格 9 宫格
+		colorSpec: true, // 是否展示 Color Spec 调色规范切换
+		wallpaperMode: true, // 是否展示页面背景（纯色/横幅）切换
+		layoutMode: true, // 是否展示文章列表布局（列表/网格）切换
+		reduceMotion: true, // 是否展示减少动效切换
+		texture: true, // 是否展示背景纹理选择
+	},
+	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
+	// IANA time zone for precise post and moment timestamps. It is independent of lang.
+	timeZone: "Asia/Shanghai",
+	siteStartDate: "2024-08-04",
+	themeColor: {
+		hue: 240, // Default hue 0-360. 站点设计默认粉紫（偏二次元）；262 紫 / 345 粉 也可选
+		fixed: false, // Hide the theme color picker for visitors
+		// Dynamic Material 3 palette style (TonalSpot/Vibrant/Content/Expressive/Rainbow/FruitSalad/Monochrome/Neutral/Fidelity)
+		style: "tonalSpot",
+		// Design spec version: "2021" (MD3) or "2025" (M3 Expressive)。角色集一致，
+		// 差异仅在调色板派生（库的 colorSpec 静态为 2025 委托）
+		spec: "2025",
+		// 配色方案："shirone" 主题原版 HCT 动态配色；"mizuki" 旧站 Mizuki 的 oklch
+		// 公式配色（完全照抄，见 src/styles/palettes.styl）。访客可在显示设置里切换。
+		palette: "shirone",
+	},
+	// 默认页面背景模式："banner" 使用壁纸横幅，"none" 使用主题纯色。
+	// 访客在“显示设置”中的选择会保存在浏览器中，并覆盖这里的默认值。
+	wallpaperMode: {
+		defaultMode: "banner",
+	},
+	// 页面背景纹理系统配置（5 大精美预设 + 零开销 HCT 动态取色）
+	texture: {
+		enable: false, // 是否启用背景纹理系统
+		defaultPreset: "starlight", // 默认纹理预设："none" | "starlight" | "cyber-dots" | "topography" | "geometric" | "sakura"
+		defaultOpacity: 0.12, // 默认纹理浓度 (0.05 ~ 0.25)
+		allowMotion: true, // 是否允许背景微动效（开启 reduced-motion 时自动静止）
+	},
+	banner: {
+		// 推荐将图片放入 src/assets，并填写相对 src 的路径，以启用构建期 AVIF/WebP 响应式优化。
+		// 以 "/" 开头的 public 路径与远程 URL 仍可用，但会保留原图、不生成候选。
+		// desktop 用于 >= 1024px；mobile 仅用于 < 1024px 的首页，手机非首页不显示壁纸。
+		// 数组顺序就是轮播顺序；只需要静态 Banner 时，每组保留一张图片即可。
+		src: {
+			desktop: [
+				"assets/images/banner/desktop/1.jpg",
+				"assets/images/banner/desktop/2.jpg",
+				"assets/images/banner/desktop/3.jpg",
+				"assets/images/banner/desktop/4.jpg",
+				"assets/images/banner/desktop/5.png",
+			],
+			mobile: [
+				"assets/images/banner/mobile/1.jpg",
+				"assets/images/banner/mobile/2.jpg",
+			],
+		},
+		// 图片裁切焦点："top"、"center" 或 "bottom"。
+		position: "center",
+		dim: {
+			// 在图片上覆盖黑色遮罩以提高标题和顶部栏的对比度；opacity 范围为 0-1。
+			enable: true,
+			opacity: 0.24,
+		},
+		homeText: {
+			// 仅在首页 Banner 中显示，标题与副标题会上下居中排列。
+			enable: true,
+			title: "Cotaspace",
+			quote: {
+				enable: true,
+				speed: 45,
+				translateByDefault: false,
+				rotateInterval: 12000,
+			},
+			typewriter: {
+				// 副标题逐字显示；关闭后直接显示完整副标题。
+				enable: true,
+				// 打字速度（每个字符间隔，毫秒）。
+				speed: 100,
+				// 回退反向删除速度（每个字符间隔，毫秒）。
+				deleteSpeed: 50,
+				// 打字完成后停顿时间，单位为毫秒。
+				pauseTime: 2000,
+				// 完成后是否循环播放；关闭表示只播放一次。
+				loop: true,
+			},
+		},
+		carousel: {
+			// 是否开启多张图片自动轮播；多张图片时生效，单张图片时自动降级为静态展示。
+			enable: true,
+			// 轮播切换间隔时间（毫秒），运行时最小值限制为 3000ms。
+			interval: 6000,
+			// 交叉淡入淡出（Crossfade）过渡时长（毫秒，默认 1200ms）。
+			fadeDuration: 1200,
+			// 运镜呼吸动画模式："ken-burns"（默认，循环运镜）| "zoom-in"（推进）| "zoom-out"（拉远）| "pan-left"（左移）| "pan-right"（右移）| "none"（无运镜）。
+			animation: "ken-burns",
+		},
+		waves: {
+			// 在 Banner 底部渲染页面背景色水波纹；关闭后不输出波浪 DOM。
+			enable: true,
+		},
+	},
+	// Markdown 正文图片处理；仅匹配远程图片，不会产生额外网络请求或客户端代码。
+	imageOptimization: {
+		// 为需要防盗链兼容的图片 CDN 添加 referrerpolicy="no-referrer"，支持通配符。
+		noReferrerDomains: ["*.hdslb.com"],
+	},
+	toc: {
+		enable: true, // Display the table of contents on the right side of the post
+		depth: 2, // Maximum heading depth to show in the table, from 1 to 3
+	},
+	progressIndicator: {
+		// 进度条预设样式：dual 双向扫描（官方默认双线）/ single 单向扫描（单线）
+		style: "dual",
+	},
+	favicon: [
+		// 浏览器标签页图标，路径相对于 public 目录。
+		{ src: "/cube.svg" },
+	],
+});
 
-export const siteConfig: SiteConfig = {
-  title: "Cotaspace",
-  subtitle: "Tascota 的网站",
-  siteURL: "https://tascota.github.io/", // 请替换为你的站点URL，以斜杠结尾
-  siteStartDate: "2024-08-04", // 站点开始运行日期，用于站点统计组件计算运行天数
+/**
+ * 解析并返回背景纹理配置选项（包含关闭短路与 0 开销优化判定）
+ */
+export function resolveTextureOptions(
+	config: boolean | TextureConfig | undefined = siteConfig.texture,
+	displaySettingsTexture: boolean = siteConfig.displaySettings?.texture ?? true,
+): ResolvedTextureOptions {
+	if (config === false || config === undefined) {
+		return {
+			enable: false,
+			defaultPreset: "none",
+			defaultOpacity: 0.12,
+			allowMotion: false,
+		};
+	}
 
-  lang: SITE_LANG,
+	if (config === true) {
+		return {
+			enable: true,
+			defaultPreset: "starlight",
+			defaultOpacity: 0.12,
+			allowMotion: true,
+		};
+	}
 
-  themeColor: {
-    hue: 240, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
-    fixed: false, // 对访问者隐藏主题色选择器
-  },
+	const enable = config.enable ?? true;
+	const defaultPreset = config.defaultPreset ?? "starlight";
+	const defaultOpacity = config.defaultOpacity ?? 0.12;
+	const allowMotion = config.allowMotion ?? true;
 
-  // 特色页面开关配置（关闭未使用的页面有助于提升 SEO，关闭后请记得在 navbarConfig 中移除对应链接）
-  featurePages: {
-    anime: true, // 番剧页面开关
-    diary: false, // 日记页面开关
-    friends: false, // 友链页面开关
-    projects: false, // 项目页面开关
-    skills: false, // 技能页面开关
-    timeline: true, // 时间线页面开关
-    albums: true, // 相册页面开关
-    devices: false, // 设备页面开关
-    aiTools: false, // AI 工具页面开关
-  },
+	// 性能短路优化：
+	// 如果配置 enable: false，或者 defaultPreset: "none" 且显示设置面板未允许切换（访客也无法开启），
+	// 则自动视为完全关闭以达成零 DOM、零 CSS、零运行时代价。
+	const effectiveEnable =
+		enable && (defaultPreset !== "none" || displaySettingsTexture);
 
-  // 顶栏标题配置
-  navbarTitle: {
-    // 显示模式："text-icon" 显示图标+文本，"logo" 仅显示Logo
-    mode: "text-icon",
-    // 顶栏标题文本
-    text: "Cotaspace",
-    // 顶栏标题图标路径，默认使用 public/assets/home/home.webp
-    icon: "assets/home/cube.svg",
-    // 网站Logo图片路径
-    logo: "assets/home/cube.svg",
-  },
+	return {
+		enable: effectiveEnable,
+		defaultPreset,
+		defaultOpacity,
+		allowMotion,
+	};
+}
 
-  // 页面自动缩放配置
-  pageScaling: {
-    enable: true, // 是否开启自动缩放
-    targetWidth: 2000, // 目标宽度，低于此宽度时开始缩放
-  },
+/** 站点默认配色风格（访客未做选择时的回退值） */
+export function getDefaultStyle(): string {
+	return siteConfig.themeColor.style;
+}
 
-  bangumi: {
-    userId: "tascota", // 在此处设置你的Bangumi用户ID，可以设置为 "sai" 测试
-    fetchOnDev: false, // 是否在开发环境下获取 Bangumi 数据（默认 false），获取前先执行 pnpm build 构建 json 文件
-  },
+/** 站点默认 Color Spec（2021 / 2025） */
+export function getDefaultSpec(): string {
+	return siteConfig.themeColor.spec;
+}
 
-  bilibili: {
-    vmid: "361417173", // 在此处设置你的Bilibili用户ID (uid)，例如 "1129280784"
-    fetchOnDev: false, // 是否在开发环境下获取 Bilibili 数据（默认 false）
-    coverMirror: "", // 封面图片镜像源（可选，如果需要使用镜像源，例如 "https://images.weserv.nl/?url="）
-    useWebp: true, // 是否使用WebP格式（默认 true）
+/** 站点默认配色方案（shirone / mizuki） */
+export function getDefaultPalette(): ColorPalette {
+	return siteConfig.themeColor.palette ?? "shirone";
+}
 
-    // bilibili 观看进度配置说明(可选，如需配置仔细阅读):
-    // 1. 本地开发：请在 .env 文件中填写 BILI_SESSDATA=your_SESSDATA
-    // 2. 远程构建：请在 GitHub 仓库 Settings -> Secrets 中添加 BILI_SESSDATA
-    // 注意：SESSDATA 为账号凭证，为防止泄露，切记不可使用硬编码。
-    // 安全提示：如 SESSDATA 已泄露，请打开 B站手机端 —— 我的 —— 设置 —— 安全隐私 —— 登陆设备管理 —— 一键退登，销毁已泄露的账号凭证
-  },
-
-  anime: {
-    mode: "bangumi", // 番剧页面模式："bangumi" 使用Bangumi API，"local" 使用本地配置，"bilibili" 使用Bilibili API
-  },
-
-  // 日记页面 Memos API 地址，留空则使用静态数据
-  diaryApiUrl: "",
-
-  // 文章列表布局配置
-  postListLayout: {
-    // 默认布局模式："list" 列表模式（单列布局），"grid" 网格模式（双列布局）
-    // 注意：如果侧边栏配置启用了"both"双侧边栏，则无法使用文章列表"grid"网格（双列）布局
-    defaultMode: "list",
-    // 是否启用布局切换功能
-    enable: true,
-    // 是否允许用户切换布局
-    allowSwitch: true,
-    // 文章列表页分类导航条配置
-    categoryBar: {
-      enable: true, // 是否在文章列表页显示分类导航条
-    },
-  },
-
-  // 标签样式配置
-  tagStyle: {
-    // 是否使用新样式（悬停高亮样式）还是旧样式（外框常亮样式）
-    useNewStyle: false,
-  },
-
-  // 壁纸模式配置
-  wallpaperMode: {
-    // 默认壁纸模式：banner=顶部横幅，fullscreen=全屏壁纸，none=无壁纸
-    defaultMode: "banner",
-    // 整体布局方案切换按钮显示设置（默认："desktop"）
-    // "off" = 不显示
-    // "mobile" = 仅在移动端显示
-    // "desktop" = 仅在桌面端显示
-    // "both" = 在所有设备上显示
-    showModeSwitchOnMobile: "both",
-  },
-
-  banner: {
-    // 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
-    src: {
-      desktop: [
-        "/assets/desktop-banner/1.jpg",
-        "/assets/desktop-banner/2.jpg",
-        "/assets/desktop-banner/3.jpg",
-        "/assets/desktop-banner/4.jpg",
-        "/assets/desktop-banner/5.png",
-      ], // 桌面横幅图片
-      mobile: ["/assets/mobile-banner/1.jpg", "/assets/mobile-banner/2.jpg"], // 移动横幅图片
-    }, // 使用本地横幅图片
-
-    position: "center", // 等同于 object-position，仅支持 'top', 'center', 'bottom'。默认为 'center'
-
-    carousel: {
-      enable: true,
-      interval: 3,
-      switchable: true,
-    },
-
-    waves: {
-      enable: true,
-      performanceMode: false,
-      mobileDisable: false,
-      switchable: true,
-    },
-
-    // PicFlow API支持(智能图片API)
-    imageApi: {
-      enable: false, // 启用图片API
-      url: "http://domain.com/api_v2.php?format=text&count=4", // API地址，返回每行一个图片链接的文本
-    },
-    // 这里需要使用PicFlow API的Text返回类型,所以我们需要format=text参数
-    // 项目地址:https://github.com/matsuzaka-yuki/PicFlow-API
-    // 请自行搭建API
-
-    homeText: {
-      enable: true,
-      title: "Cotaspace", // 横幅标题文本
-      switchable: true,
-
-      subtitle: [
-        "奇跡も、魔法も、あるんだよ",
-        "ああ 藍の色 夜明けと蛍",
-        "私、気になります！",
-        "あぁ 夏は今もう一回",
-        "この夏の物語は、終わらない",
-        "これで勝ったと思うなよ！",
-        "青空だけが見たいのは我儘ですか。",
-        "そして、次の曲が始まるのです！",
-        "終わるまでは終わらないよ",
-        "See you in the summer somewhere.",
-        "いつも通り",
-        "Don’t Panic",
-      ],
-      typewriter: {
-        enable: true, // 启用副标题打字机效果
-
-        speed: 100, // 打字速度（毫秒）
-        deleteSpeed: 50, // 删除速度（毫秒）
-        pauseTime: 2000, // 完全显示后的暂停时间（毫秒）
-      },
-    },
-
-    credit: {
-      enable: true, // 显示横幅图片来源文本
-
-      text: "Click for details.", // 要显示的来源文本
-      url: "/about/#License", // （可选）原始艺术品或艺术家页面的 URL 链接
-    },
-
-    navbar: {
-      transparentMode: "semifull", // 导航栏透明模式："semi" 半透明加圆角，"full" 完全透明，"semifull" 动态透明
-    },
-  },
-  toc: {
-    enable: true, // 总开关，启用目录功能
-    mobileTop: true, // 手机端顶部 TOC 按钮
-    desktopSidebar: true, // 电脑端右侧边栏 TOC
-    floating: true, // 悬浮 TOC 按钮
-    depth: 2, // 目录深度，1-6，1 表示只显示 h1 标题，2 表示显示 h1 和 h2 标题，依此类推
-    useJapaneseBadge: false, // 使用日语假名标记（あいうえお...）代替数字，开启后会将 1、2、3... 改为 あ、い、う...
-  },
-  showCoverInContent: true, // 在文章内容页显示文章封面
-  generateOgImages: false, // 启用生成OpenGraph图片功能,注意开启后要渲染很长时间，不建议本地调试的时候开启
-  favicon: [
-    // 留空以使用默认 favicon
-    // {
-    //   src: '/favicon/icon.png',    // 图标文件路径
-    //   theme: 'light',              // 可选，指定主题 'light' | 'dark'
-    //   sizes: '32x32',              // 可选，图标大小
-    // }
-  ],
-
-  // 字体现在通过 astro.config.mjs 的 fonts 选项配置（Astro Font API）
-  showLastModified: true, // 控制"上次编辑"卡片显示的开关
-  pageProgressBar: {
-    enable: true, // 启用页面顶部进度条
-    height: 3, // 进度条高度 3px
-    duration: 6000, // 动画时长 6s
-  },
-
-  thirdPartyAnalytics: {
-    enable: false, // 是否启用第三方统计（Microsoft Clarity），默认关闭，启用可能影响 Lighthouse 评分
-    clarityId: "", // Clarity 项目 ID
-  },
-  // 卡片样式配置
-  card: {
-    border: true, // 开启卡片边框和微阴影，让卡片更有立体感
-    followTheme: false, // 卡片背景跟随主题色相
-  },
-  // 图片优化配置
-  imageOptimization: {
-    formats: "webp", // 图片输出格式："avif"、"webp" 或 "both"（avif+webp，最优质量但构建更慢）
-    quality: 85, // 图片质量，推荐 70-85
-    noReferrerDomains: [
-      // 需要添加 referrerpolicy="no-referrer" 的域名（支持通配符）
-      "*.hdslb.com", // Bilibili CDN
-    ],
-  },
-};
-
-export { SITE_LANG };
+/** 解析并返回显示设置面板各项开关（未配置时默认 true） */
+export function resolveDisplaySettings(): {
+	palette: boolean;
+	colorStyle: boolean;
+	colorSpec: boolean;
+	wallpaperMode: boolean;
+	layoutMode: boolean;
+	reduceMotion: boolean;
+	texture: boolean;
+} {
+	const cfg = siteConfig.displaySettings;
+	const textureOpts = resolveTextureOptions(
+		siteConfig.texture,
+		cfg?.texture ?? true,
+	);
+	return {
+		palette: cfg?.palette ?? true,
+		colorStyle: cfg?.colorStyle ?? true,
+		colorSpec: cfg?.colorSpec ?? true,
+		wallpaperMode: cfg?.wallpaperMode ?? true,
+		layoutMode: cfg?.layoutMode ?? true,
+		reduceMotion: cfg?.reduceMotion ?? true,
+		texture: textureOpts.enable && (cfg?.texture ?? true),
+	};
+}

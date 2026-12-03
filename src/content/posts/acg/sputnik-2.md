@@ -4,8 +4,9 @@ published: 2026-03-06
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/369683
 #description:
+license:
+  source: https://bgm.tv/blog/369683
 ---
 
 一种随机的相遇。
@@ -34,6 +35,6 @@ sourceLink: https://bgm.tv/blog/369683
 
 只要不去想到书本外我们自己的结局。
 
-[>](../../books/sputnik-3/)
+[>](../../reading/sputnik-3/)
 
 > Added in v1.11.6, 2026-03-07.

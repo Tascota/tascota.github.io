@@ -4,8 +4,9 @@ published: 2026-02-15
 tags: [Shiori]
 category: Reading
 draft: false
-sourceLink: https://book.douban.com/review/17448940
 #description:
+license:
+  source: https://book.douban.com/review/17448940
 ---
 
 从标题，并看不出《个人的体验》一书主要在讲什么。但结合对于作者大江健三郎的只言片语的介绍，便可一窥其内容了。1963 年，他的儿子光出生，天生患有脑疾，智力具有缺陷。本书的故事也几乎围绕着这一事件展开，不同的只是主人公变成了“鸟（bird）”。
