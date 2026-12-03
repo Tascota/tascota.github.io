@@ -4,8 +4,9 @@ published: 2025-05-18
 tags: [Shiori]
 category: Reading
 draft: false
-sourceLink: https://www.bilibili.com/read/cv41710966
 #description:
+license:
+  source: https://www.bilibili.com/read/cv41710966
 ---
 
 # 在“黑暗森林”之前

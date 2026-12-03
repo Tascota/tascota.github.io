@@ -4,8 +4,9 @@ published: 2024-08-28
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/343473
 #description:
+license:
+  source: https://bgm.tv/blog/343473
 ---
 
 笔者最近罹患高二病，可能对自我新形成的世界观产生了皈依者狂热。本篇只算是随笔，不是真的在评论作品。

@@ -4,8 +4,9 @@ published: 2026-04-12
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/372032
 #description:
+license:
+  source: https://bgm.tv/blog/372032
 ---
 
 又一个季度平稳又舒适地（除了推子）结束了。

@@ -4,8 +4,9 @@ published: 2025-08-17
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/359521
 #description:
+license:
+  source: https://bgm.tv/blog/359521
 ---
 
 这个季度号称是史上最强七月。

@@ -4,8 +4,9 @@ published: 2026-10-28
 tags: [Geographiae, Linguistici]
 category: Studying
 draft: false
-sourceLink: https://zhuanlan.zhihu.com/p/2100981700226556559
 #description:
+license:
+  source: https://zhuanlan.zhihu.com/p/2100981700226556559
 ---
 
 众所周知，现代汉语相对排斥单音节词，这在地名中也有所体现。

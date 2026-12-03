@@ -4,8 +4,9 @@ published: 2026-01-18
 tags: [Shiori]
 category: Reading
 draft: false
-sourceLink: https://book.douban.com/review/17402295
 #description:
+license:
+  source: https://book.douban.com/review/17402295
 ---
 
 看完了《月亮与六便士》。

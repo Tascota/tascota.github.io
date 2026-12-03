@@ -3,6 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -10,13 +11,14 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
 jobs:
   build:
-    name: Build and Deploy
+    name: Build and deploy
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,16 +29,24 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: "26.13.0"
           cache: "pnpm"
 
       - name: Install dependencies
-        run: pnpm install --no-frozen-lockfile # 允许自动调整由于 Node 版本升级带来的锁文件微调
+        run: pnpm install --frozen-lockfile
 
-      - name: Build Astro
-        run: pnpm run build
+      # Bangumi / Bilibili 追番快照：仅当已有快照过期时才联网刷新。
+      # 抓取失败不阻塞发布，页面会回落到上一次快照或本地数据（空列表）。
+      - name: Sync anime snapshot
+        continue-on-error: true
+        run: pnpm anime:sync --if-stale
+        env:
+          BILI_SESSDATA: ${{ secrets.BILI_SESSDATA }}
 
-      - name: Upload artifact
+      - name: Build
+        run: pnpm build
+
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist

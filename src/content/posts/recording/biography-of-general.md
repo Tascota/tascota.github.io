@@ -4,7 +4,8 @@ published: 2023-09-18
 tags: [Kioku]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv26599430
+license:
+  source: https://www.bilibili.com/read/cv26599430
 ---
 
 我以前一直跟着大家复读“正常人谁写日记啊”的话，现在却因为脑袋里的事情又多又乱得让我头皮发麻，开始写日记一样的东西了。恐怕我已经不是正常人了。

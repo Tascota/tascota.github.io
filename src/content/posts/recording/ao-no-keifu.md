@@ -4,7 +4,8 @@ published: 2025-02-25
 tags: [Kokoromochi]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv40823553
+license:
+  source: https://www.bilibili.com/read/cv40823553
 ---
 
 所谓苍系的偶像，就是那种有自己的目标，并且会为了那个目标而努力前进的类型。后来，在各种各样的 imas 里总会有蓝色系的三巨头，最开始的 chihaya 就是再好不过的范本。尽管在这个位置上也不时有些喜剧角色。一直以来我也一直觉得这不过是个好用的人设范本，但仔细想来，从分析这种行为逻辑开始或许也有意外的收获。

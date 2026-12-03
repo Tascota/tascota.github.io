@@ -4,8 +4,9 @@ published: 2025-10-18
 tags: [Kokoromochi]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv43410032
 #description:
+license:
+  source: https://www.bilibili.com/read/cv43410032
 ---
 
 据信，这是列夫·托洛茨基于 1927 年 4 月所言。

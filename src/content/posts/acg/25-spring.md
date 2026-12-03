@@ -4,8 +4,9 @@ published: 2025-07-19
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/357872
 #description:
+license:
+  source: https://bgm.tv/blog/357872
 ---
 
 这个月（六月）的周末，已经一口气看了两部悬疑番（《奇巧计程车》以及《只有我不存在的城市》）了。前者看完大概不过是为之绝妙所感到震撼，后者看完，倒是让凌晨三点的我不断把空调的风力和温度调大，却又同时不停地把被窝裹得越来越紧，最终让自己满身大汗地翻来覆去——啊，翻来覆去是没有的。虽然理性上说我的周围实在不会有危险，但翻来覆去好像也确实不敢，不知为何。

@@ -4,8 +4,9 @@ published: 2026-10-09
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/381394
 #description:
+license:
+  source: https://bgm.tv/blog/381394
 ---
 
 分数记录于 2026-10-07。

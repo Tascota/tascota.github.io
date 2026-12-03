@@ -4,8 +4,9 @@ published: 2026-03-06
 tags: [Shiori]
 category: Reading
 draft: false
-sourceLink: https://book.douban.com/review/17492094
 #description:
+license:
+  source: https://book.douban.com/review/17492094
 ---
 
 而《斯普特尼克恋人》，是我认为村上更加深刻——或者说，对某个特定议题讨论得更加深刻的一部作品。“孤独”。

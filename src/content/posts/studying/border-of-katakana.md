@@ -4,7 +4,8 @@ published: 2026-05-04
 tags: [Linguistici]
 category: Studying
 draft: false
-sourceLink: https://zhuanlan.zhihu.com/p/2034100531610829724
+license:
+  source: https://zhuanlan.zhihu.com/p/2034100531610829724
 ---
 
 人们老生常谈的一个话题是：日语在战后引入了无数多外来语借词，许许多多直接写成片假名，冲击了整个日语语境，乃至于造成了泛滥的“片假名地狱”。

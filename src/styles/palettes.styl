@@ -1,0 +1,175 @@
+/* ============================================================
+   Mizuki 配色方案（旧站配色，逐条照抄）
+   ------------------------------------------------------------
+   旧站 tascota.github.io（Mizuki / Fuwari）的调色板全部由 --hue 计算，
+   这里把它 src/styles/variables.styl 里的每条公式原样搬过来，映射到
+   Shirone 的语义令牌上。右边注释是它在 Mizuki 里的原名，改值时请两边对照。
+
+   生效条件：<html data-palette="mizuki">。默认（shirone）这里是死代码，
+   Shirone 原有的 HCT 动态配色一行都不会被碰到。
+
+   M3 有而 Mizuki 没有的角色（on-*、容器阶梯、outline、error），取 Mizuki
+   同一族里最接近的那条公式，注释里标了出处，不引入新的色相或色度习惯。
+   ============================================================ */
+:root[data-palette="mizuki"]
+  /* ---------- 主角色：Mizuki --primary 是 Oklch(0.70 0.14) 的亮蓝 —— */
+  --primary: oklch(0.70 0.14 var(--hue))                    /* --primary */
+  --on-primary: oklch(0.25 0.02 var(--hue))                 /* --deep-text（主色背景上的深色前景） */
+  --primary-container: oklch(0.90 0.05 var(--hue))          /* --selection-bg / --link-underline */
+  --on-primary-container: oklch(0.55 0.12 var(--hue))       /* --btn-content（浅底上的彩色文字） */
+  --inverse-primary: oklch(0.70 0.14 var(--hue))
+  --primary-fixed: oklch(0.90 0.05 var(--hue))
+  --on-primary-fixed: oklch(0.25 0.02 var(--hue))
+
+  /* ---------- 次 / 第三角色：Mizuki 是单色相，用同一族的不同明度 ---------- */
+  --secondary: oklch(0.60 0.10 var(--hue))                  /* --title-active */
+  --on-secondary: oklch(0.25 0.02 var(--hue))               /* --deep-text */
+  --secondary-container: oklch(0.95 0.025 var(--hue))       /* --btn-regular-bg（标签 / 分段控件底色） */
+  --on-secondary-container: oklch(0.55 0.12 var(--hue))     /* --btn-content */
+  --tertiary: oklch(0.60 0.10 var(--hue))                   /* --title-active */
+  --on-tertiary: oklch(0.25 0.02 var(--hue))                /* --deep-text */
+  --tertiary-container: oklch(0.93 0.04 var(--hue))         /* --toc-badge-bg */
+  --on-tertiary-container: oklch(0.55 0.12 var(--hue))      /* --btn-content */
+
+  /* ---------- 表面阶梯 ---------- */
+  --surface: oklch(0.97 0.005 var(--hue))                   /* --codeblock-bg */
+  --surface-dim: oklch(0.93 0.012 var(--hue))
+  --surface-bright: white
+  --surface-container-lowest: white
+  --surface-container-low: oklch(0.97 0.008 var(--hue))
+  --surface-container: oklch(0.95 0.02 var(--hue))          /* --btn-regular-bg 同族 */
+  --surface-container-high: oklch(0.93 0.025 var(--hue))    /* --btn-regular-bg-hover 同族 */
+  --surface-container-highest: oklch(0.90 0.03 var(--hue))  /* --btn-regular-bg-active 同族 */
+  --surface-variant: oklch(0.90 0.03 var(--hue))
+  --surface-tint: var(--primary)
+
+  /* ---------- 文字与描边：Mizuki 用纯黑 / 纯白加透明度 ---------- */
+  --on-surface: oklch(0.20 0.01 var(--hue))                 /* black/90 */
+  --on-surface-variant: oklch(0.45 0.01 var(--hue))         /* --content-meta = black/70 */
+  --outline: oklch(0.82 0.005 var(--hue))                   /* --meta-divider = black/20 */
+  --outline-variant: oklch(0.94 0.003 var(--hue))           /* --line-divider = black/08 */
+  --inverse-surface: oklch(0.20 0.01 var(--hue))
+  --inverse-on-surface: oklch(0.97 0.005 var(--hue))
+
+  /* ---------- 错误色：Mizuki --admonitions-color-caution ---------- */
+  --error: oklch(0.60 0.20 25)
+  --on-error: oklch(0.99 0.01 25)
+  --error-container: oklch(0.93 0.06 25)
+  --on-error-container: oklch(0.36 0.12 25)
+
+  /* ---------- 画布与卡片：Mizuki 的三个顶层表面 ---------- */
+  --page-bg: oklch(0.95 0.01 var(--hue))                    /* --page-bg */
+  --card-bg: white                                          /* --card-bg */
+  --float-panel-bg: white                                   /* --float-panel-bg */
+
+  /* ---------- 组件别名：Mizuki 里这些是独立令牌，直接对齐 ---------- */
+  --btn-content: oklch(0.55 0.12 var(--hue))                /* --btn-content */
+  --btn-regular-bg: oklch(0.95 0.025 var(--hue))            /* --btn-regular-bg */
+  --btn-regular-bg-hover: oklch(0.90 0.05 var(--hue))       /* --btn-regular-bg-hover */
+  --btn-regular-bg-active: oklch(0.85 0.08 var(--hue))      /* --btn-regular-bg-active */
+  --btn-plain-bg-hover: oklch(0.95 0.025 var(--hue))        /* --btn-plain-bg-hover */
+  --btn-plain-bg-active: oklch(0.98 0.01 var(--hue))        /* --btn-plain-bg-active */
+  --field-filled-bg: oklch(0.95 0.025 var(--hue))           /* 与 --btn-regular-bg 同族 */
+  --deep-text: oklch(0.25 0.02 var(--hue))                  /* --deep-text */
+  --title-active: oklch(0.60 0.10 var(--hue))               /* --title-active */
+  --line-divider: rgba(0, 0, 0, 0.08)                       /* --line-divider */
+  --line-color: rgba(0, 0, 0, 0.1)                          /* --line-color */
+  --meta-divider: rgba(0, 0, 0, 0.2)                        /* --meta-divider */
+  --inline-code-bg: oklch(0.95 0.025 var(--hue))            /* --inline-code-bg */
+  --inline-code-color: oklch(0.55 0.12 var(--hue))          /* --inline-code-color */
+  --selection-bg: oklch(0.90 0.05 var(--hue))               /* --selection-bg */
+  --codeblock-selection: oklch(0.90 0.05 var(--hue))        /* --codeblock-selection */
+  --codeblock-bg: oklch(0.97 0.005 var(--hue))              /* --codeblock-bg */
+  --codeblock-topbar-bg: oklch(0.94 0.01 var(--hue))        /* --codeblock-topbar-bg */
+  --license-block-bg: rgba(0, 0, 0, 0.03)                   /* --license-block-bg */
+  --link-underline: oklch(0.93 0.04 var(--hue))             /* --link-underline */
+  --link-hover: oklch(0.95 0.025 var(--hue))                /* --link-hover */
+  --link-active: oklch(0.90 0.05 var(--hue))                /* --link-active */
+
+  /* ---------- 少数组件直接读 --mc-*（顶栏浮层还原主题色、mermaid 着色），
+       一并指到 Mizuki 的公式，避免这些角落漏出 HCT 配色 ---------- */
+  --mc-primary: oklch(0.70 0.14 var(--hue))
+  --mc-primary-container: oklch(0.90 0.05 var(--hue))
+  --mc-on-surface: oklch(0.20 0.01 var(--hue))
+  --mc-on-surface-variant: oklch(0.45 0.01 var(--hue))
+
+:root.dark[data-palette="mizuki"]
+  /* ---------- 主角色 ---------- */
+  --primary: oklch(0.75 0.14 var(--hue))                    /* --primary */
+  --on-primary: oklch(0.25 0.02 var(--hue))                 /* --deep-text */
+  --primary-container: oklch(0.40 0.08 var(--hue))          /* --link-underline（暗色） */
+  --on-primary-container: oklch(0.75 0.10 var(--hue))       /* --btn-content（暗色） */
+  --inverse-primary: oklch(0.75 0.14 var(--hue))
+  --primary-fixed: oklch(0.90 0.05 var(--hue))
+  --on-primary-fixed: oklch(0.25 0.02 var(--hue))
+
+  /* ---------- 次 / 第三角色 ---------- */
+  --secondary: oklch(0.75 0.10 var(--hue))                  /* --btn-content（暗色） */
+  --on-secondary: oklch(0.25 0.02 var(--hue))
+  --secondary-container: oklch(0.33 0.035 var(--hue))       /* --btn-regular-bg（暗色） */
+  --on-secondary-container: oklch(0.75 0.10 var(--hue))
+  --tertiary: oklch(0.75 0.10 var(--hue))
+  --on-tertiary: oklch(0.25 0.02 var(--hue))
+  --tertiary-container: oklch(0.38 0.05 var(--hue))
+  --on-tertiary-container: oklch(0.80 0.08 var(--hue))
+
+  /* ---------- 表面阶梯 ---------- */
+  --surface: oklch(0.17 0.015 var(--hue))                   /* --codeblock-bg（暗色） */
+  --surface-dim: oklch(0.15 0.014 var(--hue))
+  --surface-bright: oklch(0.25 0.015 var(--hue))
+  --surface-container-lowest: oklch(0.20 0.015 var(--hue))
+  --surface-container-low: oklch(0.19 0.015 var(--hue))     /* --float-panel-bg（暗色） */
+  --surface-container: oklch(0.23 0.015 var(--hue))         /* --card-bg（暗色） */
+  --surface-container-high: oklch(0.27 0.018 var(--hue))
+  --surface-container-highest: oklch(0.31 0.02 var(--hue))
+  --surface-variant: oklch(0.31 0.02 var(--hue))
+  --surface-tint: var(--primary)
+
+  /* ---------- 文字与描边 ---------- */
+  --on-surface: oklch(0.93 0.005 var(--hue))                /* white/90 */
+  --on-surface-variant: oklch(0.72 0.01 var(--hue))         /* --content-meta = white/60 */
+  --outline: oklch(0.42 0.01 var(--hue))                    /* --meta-divider = white/20 */
+  --outline-variant: oklch(0.28 0.008 var(--hue))           /* --line-divider = white/08 */
+  --inverse-surface: oklch(0.93 0.005 var(--hue))
+  --inverse-on-surface: oklch(0.20 0.015 var(--hue))
+
+  /* ---------- 错误色 ---------- */
+  --error: oklch(0.65 0.20 25)
+  --on-error: oklch(0.28 0.11 25)
+  --error-container: oklch(0.42 0.15 25)
+  --on-error-container: oklch(0.95 0.05 25)
+
+  /* ---------- 画布与卡片 ---------- */
+  --page-bg: oklch(0.16 0.014 var(--hue))                   /* --page-bg（暗色） */
+  --card-bg: oklch(0.23 0.015 var(--hue))                   /* --card-bg（暗色） */
+  --float-panel-bg: oklch(0.19 0.015 var(--hue))            /* --float-panel-bg（暗色） */
+
+  /* ---------- 组件别名 ---------- */
+  --btn-content: oklch(0.75 0.10 var(--hue))
+  --btn-regular-bg: oklch(0.33 0.035 var(--hue))
+  --btn-regular-bg-hover: oklch(0.38 0.04 var(--hue))
+  --btn-regular-bg-active: oklch(0.43 0.045 var(--hue))
+  --btn-plain-bg-hover: oklch(0.30 0.035 var(--hue))
+  --btn-plain-bg-active: oklch(0.27 0.025 var(--hue))
+  --field-filled-bg: oklch(0.33 0.035 var(--hue))
+  --deep-text: oklch(0.25 0.02 var(--hue))
+  --title-active: oklch(0.60 0.10 var(--hue))
+  --line-divider: rgba(255, 255, 255, 0.08)
+  --line-color: rgba(255, 255, 255, 0.1)
+  --meta-divider: rgba(255, 255, 255, 0.2)
+  --inline-code-bg: oklch(0.33 0.035 var(--hue))
+  --inline-code-color: oklch(0.75 0.10 var(--hue))
+  --selection-bg: oklch(0.40 0.08 var(--hue))
+  --codeblock-selection: oklch(0.40 0.08 var(--hue))
+  --codeblock-bg: oklch(0.17 0.015 var(--hue))
+  --codeblock-topbar-bg: oklch(0.12 0.015 var(--hue))
+  --license-block-bg: oklch(0.17 0.015 var(--hue))
+  --link-underline: oklch(0.40 0.08 var(--hue))
+  --link-hover: oklch(0.40 0.08 var(--hue))
+  --link-active: oklch(0.35 0.07 var(--hue))
+
+  /* ---------- 直接读 --mc-* 的角落 ---------- */
+  --mc-primary: oklch(0.75 0.14 var(--hue))
+  --mc-primary-container: oklch(0.40 0.08 var(--hue))
+  --mc-on-surface: oklch(0.93 0.005 var(--hue))
+  --mc-on-surface-variant: oklch(0.72 0.01 var(--hue))

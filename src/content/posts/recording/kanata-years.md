@@ -4,8 +4,9 @@ published: 2025-08-25
 tags: [Kokoromochi]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv42804694
 description: 彼方到底是怎么来的呢？
+license:
+  source: https://www.bilibili.com/read/cv42804694
 ---
 
 我还记得虹团动画第一季里的那个名场面。

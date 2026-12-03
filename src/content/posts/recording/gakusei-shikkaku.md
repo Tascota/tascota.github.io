@@ -4,8 +4,9 @@ published: 2025-07-06
 tags: [Kokoromochi]
 category: Recording
 draft: false
-sourceLink: https://www.bilibili.com/read/cv42231166
 #description:
+license:
+  source: https://www.bilibili.com/read/cv42231166
 ---
 
 年级更替，终于到了“再熬熬就过去了”的阶段的最后一年。就在今天（7 月 4 日）的晚上，我发着呆，思考着彼方的下一步应该是什么，此时我的同学看完了《人间失格》。他说自己没太看懂，我们简单地说了几句话。我似乎以某种方式点破了某一点，他在一会之后似乎突然就看懂了这部小说。

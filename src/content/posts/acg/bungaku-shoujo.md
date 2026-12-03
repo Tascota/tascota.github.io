@@ -4,8 +4,9 @@ published: 2026-11-10
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/382910
 #description:
+license:
+  source: https://bgm.tv/blog/382910
 ---
 
 > 本文是给本校动漫社的作品推荐文。囿于目的，内容较浅，请观者见谅。

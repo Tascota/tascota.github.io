@@ -4,8 +4,9 @@ published: 2025-11-09
 tags: [Shiori]
 category: Reading
 draft: false
-sourceLink: https://book.douban.com/review/17191783
 #description:
+license:
+  source: https://book.douban.com/review/17191783
 ---
 
 这本书我还是挺喜欢的。于是随便写些读后感之类的乱七八糟的东西。我不认为自己完全理解了作者的本意，以下的文字如果实际上与书有所出入，乃至完全背道而驰，也是有可能的。

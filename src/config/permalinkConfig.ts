@@ -1,18 +1,23 @@
-import type { PermalinkConfig } from "../types/config";
+﻿import type { PermalinkConfig } from "../types/permalinkConfig.ts";
+import { withUserConfig } from "../utils/config-overlay.ts";
 
-// Permalink 固定链接配置
-export const permalinkConfig: PermalinkConfig = {
-	enable: false, // 是否启用全局 permalink 功能，关闭时使用默认的文件名作为链接
+/**
+ * Permalink 固定链接配置
+ * 控制文章 URL 路由与生成模板
+ */
+export const permalinkConfig: PermalinkConfig = withUserConfig("permalink", {
+	/** 是否启用全局 permalink 功能，关闭时使用默认的文件名作为链接 (/posts/<slug>/) */
+	enable: false,
 	/**
 	 * permalink 格式模板
 	 * 支持的占位符：
-	 * - %year% : 4位年份 (2024)
-	 * - %monthnum% : 2位月份 (01-12)
-	 * - %day% : 2位日期 (01-31)
-	 * - %hour% : 2位小时 (00-23)
-	 * - %minute% : 2位分钟 (00-59)
-	 * - %second% : 2位秒数 (00-59)
-	 * - %post_id% : 文章序号（按发布时间升序排列，最早的文章为1）
+	 * - %year% : 4 位年份 (如 2024)
+	 * - %monthnum% : 2 位月份 (01-12)
+	 * - %day% : 2 位日期 (01-31)
+	 * - %hour% : 2 位小时 (00-23)
+	 * - %minute% : 2 位分钟 (00-59)
+	 * - %second% : 2 位秒数 (00-59)
+	 * - %post_id% : 文章序号（按发布时间升序排列，最早的文章为 1）
 	 * - %postname% : 文章文件名（slug，通常为全小写）
 	 * - %raw_postname% : 文章原始文件名（保留大小写）
 	 * - %category% : 分类名（无分类时为 "uncategorized"）
@@ -25,5 +30,5 @@ export const permalinkConfig: PermalinkConfig = {
 	 *
 	 * 注意：支持使用斜杠 "/" 构建嵌套路径。
 	 */
-	format: "%postname%", // 默认使用文件名
-};
+	format: "%postname%",
+});

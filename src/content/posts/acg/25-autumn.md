@@ -4,8 +4,9 @@ published: 2025-12-27
 tags: [Quarterlies]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/365644
 #description:
+license:
+  source: https://bgm.tv/blog/365644
 ---
 
 这个季度……号称是十年甚至二十年以来最弱的秋季。

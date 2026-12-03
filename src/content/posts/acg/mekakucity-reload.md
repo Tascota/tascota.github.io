@@ -4,8 +4,9 @@ published: 2025-12-14
 tags: [Critiques]
 category: ACG
 draft: false
-sourceLink: https://bgm.tv/blog/364973
 #description:
+license:
+  source: https://bgm.tv/blog/364973
 ---
 
 只是基于我为了开社团活动而查的资料，以及两年之后的我，在读完了阳炎轻小说之后，重听 Mekakucity Reload 时不经意间发出的一些感慨。不包括任何专业乐评，仅关于这张专辑的场外因素。
