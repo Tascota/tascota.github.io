@@ -64,6 +64,10 @@ export function generateGridClasses(config: ResponsiveSidebarConfig): string {
 /**
  * 主栏容器类：1024px 以下侧栏位于内容之后（第二行，还原 Fuwari 原版顺序），
  * 1024px 以上定位到对应列；dual 时主栏恒在 side 一侧（xl 不变）。
+ *
+ * 1024px 以下网格只有一列，这里不再写 `col-span-2`：单列网格里的 span 2
+ * 会额外生成一条 0 宽的隐式轨道，把那 16px 的 gap 也吃掉（窄屏上直接表现为
+ * 右边缘缺一条或内容越界）。span 1 才是单列的正确写法。
  */
 export function generatePrimarySidebarClasses(
 	config: ResponsiveSidebarConfig,
@@ -72,7 +76,6 @@ export function generatePrimarySidebarClasses(
 		"mb-4",
 		"row-start-2",
 		"row-end-3",
-		"col-span-2",
 		"lg:row-start-1",
 		"lg:row-end-2",
 		"lg:col-span-1",
@@ -112,23 +115,30 @@ export function generateSecondarySidebarClasses(
 /**
  * 主内容区类：1024px 以下全宽（第一行，内容在前），1024px 以上定位到内容列。
  * dual 时内容恒居中列（xl:col-start-2）；single 时按 side 让位。
+ *
+ * 两个窄屏要点：
+ * - 不再写基础 `col-span-2`：单列网格里的 span 2 会生成 0 宽隐式轨道，
+ *   多吃掉一个 gap，窄屏右边缘因此缺一条（配合 max-width 还会直接越界）。
+ * - 配合 `max-width` 的居中一律用 `w-full` + `mx-auto`：网格项只在宽度是
+ *   确定值时才会被轨道约束；auto 外边距 + max-width 时 Chrome 会按
+ *   max-content 定宽，手机上正文列就会比视口还宽。
  */
 export function generateMainContentClasses(
 	config: ResponsiveSidebarConfig,
 ): string {
 	const base = [
 		"transition-swup-fade",
-		"col-span-2",
 		"lg:col-span-1",
 		"overflow-hidden",
 		"min-w-0",
+		"w-full",
 	];
 
 	if (config.hasPrimary) {
 		/* 侧栏与正文并排（lg 以上）时正文列铺满自己的轨道：左右间距恒等于网格
-		   gap，与卡片上下的间距一致，也不会再出现「轨道比 45rem 宽时正文被
-		   mx-auto 居中、两侧各留一大截空白」。lg 以下侧栏堆叠到正文之后，
-		   仍需限宽，否则平板上的正文会被拉成一条长线。 */
+		   gap，与卡片上下的间距一致，也不会再出现「轨道比上限宽时正文被居中、
+		   两侧各留一大截空白」。lg 以下侧栏堆叠到正文之后，仍需限宽，
+		   否则平板上的正文会被拉成一条长线。 */
 		base.push(
 			"max-w-[var(--content-max-width)]",
 			"mx-auto",
