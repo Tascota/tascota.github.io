@@ -4,13 +4,9 @@ published: 2024-11-09
 tags: [Quarterlies]
 category: ACG
 draft: false
-#sourceLink:
-description: 本文是为本校动漫社吐槽社活而写的提纲一类。
 ---
 
 > 本文是为本校动漫社吐槽社活而写的提纲一类。
-
-<br>
 
 # 好评如潮组
 

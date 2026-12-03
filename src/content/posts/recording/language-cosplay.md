@@ -4,7 +4,6 @@ published: 2021-03-24
 tags: [Kioku]
 category: Recording
 draft: false
-description: 顺便解释一下“Tascota”这个名字的含义。
 license:
   source: https://www.bilibili.com/read/cv10453055
 ---

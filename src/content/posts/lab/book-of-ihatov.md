@@ -1,7 +1,7 @@
 ---
 title: 伊哈托布语纲领
 published: 2026-09-21
-tags: [Conlang]
+tags: [Linguistici]
 category: Lab
 draft: false
 description: 一种融合东西洋音节美的人造语言尝试

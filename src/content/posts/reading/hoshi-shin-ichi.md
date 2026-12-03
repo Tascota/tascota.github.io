@@ -4,8 +4,6 @@ published: 2025-01-05
 tags: [Shiori]
 category: Reading
 draft: false
-#sourceLink:
-description: 本文是为本校图协的供稿。
 ---
 
 > 本文是为本校图协的供稿。

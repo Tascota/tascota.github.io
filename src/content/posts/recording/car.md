@@ -4,7 +4,6 @@ published: 2022-09-13
 tags: [Kioku]
 category: Recording
 draft: false
-#description: 不过，虽然是小游戏，年仅八九岁的 Tascota 毫不畏惧。
 license:
   source: https://www.bilibili.com/read/cv18563750
 ---
