@@ -27,3 +27,16 @@
 .markdown-content code {
   font-weight: inherit;
 }
+
+/*
+ * Tailwind Typography draws the decorative curly quotes around a blockquote
+ * with `blockquote p:first-of-type::before` / `p:last-of-type::after`, and it
+ * emits those rules in the utilities layer. A reset in `markdown.css`
+ * (components layer) can therefore never win the cascade regardless of
+ * specificity, which is why Shirone quotes only carry the leading accent bar.
+ * Keep the reset in the layer Typography owns.
+ */
+.markdown-content blockquote p:first-of-type::before,
+.markdown-content blockquote p:last-of-type::after {
+  content: none;
+}

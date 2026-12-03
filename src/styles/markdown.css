@@ -100,11 +100,8 @@
       @apply content-[''] absolute -left-1 block transition bg-[var(--primary)] h-full w-1 rounded-full;
     }
 
-    /* Remove the double quotes from default styles */
-    p:before,
-    p:after {
-      @apply content-none;
-    }
+    /* Typography's curly quotes are reset in `markdown-typography.css`, the
+       utilities-layer bridge; a components-layer reset loses to that layer. */
   }
 
   img {
