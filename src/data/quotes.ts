@@ -134,7 +134,7 @@ export const quotes: Quote[] = [
 				origin: "「魔法少女まどか☆マギカ」",
 			},
 			x_ihatov: {
-				text: "Sucinuwiax no sono fatuo uem te Édamasiux Kyubem",
+				text: "Sucinuwix no sono fatuo uem te Édamasiux Kyubem",
 				author: "Kaname Madoka",
 				origin: "Puella Magi Madoka Magica",
 			},
@@ -204,7 +204,7 @@ export const quotes: Quote[] = [
 				origin: "「More One Night」",
 			},
 			x_ihatov: {
-				text: "Unuwax ut ta Uwax",
+				text: "Unowax ut ta Owax",
 				author: "Chito & Yūri",
 				origin: "More One Night",
 			},
@@ -486,7 +486,7 @@ export const quotes: Quote[] = [
 			x_ihatov: {
 				text: "Nianne sodatata, tionem domoperide ununiza naory oitte",
 				author: "Kiriyama An",
-				origin: "Liz et Aoo Avius",
+				origin: "mono",
 			},
 		},
 	},
@@ -519,7 +519,7 @@ export const quotes: Quote[] = [
 				origin: "「四畳半神話大系」",
 			},
 			x_ihatov: {
-				text: "Sem unsizaqua iquo itos, deco sa, te imatis et tracis, ette sa ei'Gatya",
+				text: "Sem unsizaqua iquo itòs, deco sa, te imatis et tracis, ette sa ei'Gatya",
 				author: "Higuchi Seitarō",
 				origin: "La Cosma Camuiei Tatamiin",
 			},
@@ -554,7 +554,7 @@ export const quotes: Quote[] = [
 				origin: "「少女終末旅行」",
 			},
 			x_ihatov: {
-				text: "Ta Vival brevicciona oitte…",
+				text: "Ta Vival bravicciona oitte…",
 				author: "Yūri",
 				origin: "Owo Tabi Otomineì",
 			},
@@ -589,7 +589,7 @@ export const quotes: Quote[] = [
 				origin: "「神椿市建設中。」",
 			},
 			x_ihatov: {
-				text: "Imemer vertaxis cecaios asuis",
+				text: "Imemer vertixis cecaios asuis",
 				author: "Kaf",
 				origin: "Kamitsubaki-Polis Carizal.",
 			},
@@ -626,7 +626,7 @@ export const quotes: Quote[] = [
 			x_ihatov: {
 				text: "Iffe do 'tanocitim' unowaqua, ua unnegawia posto 'tanocitim' oitte",
 				author: "Tanigawa Ruri",
-				origin: "Gemma Rurii",
+				origin: "Gemum Rurii",
 			},
 		},
 	},
@@ -823,7 +823,7 @@ export const quotes: Quote[] = [
 				origin: "「キノの旅」",
 			},
 			x_ihatov: {
-				text: "Traco cecai floriodona nos, demme traca",
+				text: "Traco cecai floroidona nos, demme traca",
 				origin: "Tabi Kinoi",
 			},
 		},
@@ -857,7 +857,7 @@ export const quotes: Quote[] = [
 				origin: "「メカクシティリロード」",
 			},
 			x_ihatov: {
-				text: "Iffe natsum te Owata tsuzukax, ette oi catari irax no. Satto te Sodateta, uarawax ety oi oidèr no.",
+				text: "Iffe natsum te Owata tsuzukax, ette oio catari irax no. Satto te Sodateta, uarawax ety oio oidèr no.",
 				author: "Tateyama Ayano",
 				origin: "Resis Mekakupoliei",
 			},
@@ -1061,7 +1061,7 @@ export const quotes: Quote[] = [
 				origin: "「さよーならみなさん」",
 			},
 			x_ihatov: {
-				text: "Demme de oi tempinor ua nita do \"otonùm\"?",
+				text: "De oio tempinor ua nitano do \"otonùm\"?",
 				author: "siinamota",
 				origin: "Adìe Minus",
 			},
@@ -1236,7 +1236,7 @@ export const quotes: Quote[] = [
 				origin: "「山月記」",
 			},
 			x_ihatov: {
-				text: "Quodde cowaia tem Ego al'unnia gemem, ette unisamia salo migakim; demme, al'fidia tem Ego ei'niax gemem, cede tem Lapitto paxy homonax.",
+				text: "Quodde cowaia tem Ego al'unnia gemùm, ette unisamia salo migakim; demme, al'fidia tem Ego ei'niax gemùm, cede tem Lapitto paxy homonax.",
 				author: "Nakajima Atsushi",
 				origin: "La Luna Montanis",
 			},

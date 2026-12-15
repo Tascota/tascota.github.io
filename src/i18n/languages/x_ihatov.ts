@@ -7,7 +7,7 @@ export const x_ihatov: Translation = {
 	[Key.aboutBanner]: "Ua unstudia ordino hominos",
 	[Key.aboutBannerAttribution]: "— Suzumiya Haruhi, La Cumoidity i Suzumiya Haruhi",
 	[Key.versions]: "Verti",
-	[Key.versionsBanner]: "Iffe aburia ampullam, sa sizax do [aburo ampullos]!",
+	[Key.versionsBanner]: "Iffe aburia ampullam, ia sizax do [aburo ampullos]!",
 	[Key.versionsBannerAttribution]: "— Sakuraba Emma, La Iudicis Magistì de Magio Otomeus",
 	[Key.navLinks]: "Necti",
 	[Key.navMy]: "Ui",
