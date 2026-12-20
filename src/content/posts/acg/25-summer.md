@@ -29,9 +29,9 @@ license:
 
 <br>
 
-# Tier S
+## Tier S
 
-## <span lang="ja">瑠璃の宝石</span> / 琉璃的宝石
+### <span lang="ja">瑠璃の宝石</span> / 琉璃的宝石
 
 <a href="https://bgm.tv/subject/512190">Bangumi</a> 8.15 / Tascota 9.0
 
@@ -57,7 +57,7 @@ license:
 
 <br>
 
-## <span lang="ja">フードコートで、また明日。</span> / 明天，美食广场见。
+### <span lang="ja">フードコートで、また明日。</span> / 明天，美食广场见。
 
 <a href="https://bgm.tv/subject/528438">Bangumi</a> 7.43 / Tascota 8.5
 
@@ -81,9 +81,9 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-# Tier A
+## Tier A
 
-## <span lang="ja">タコピーの原罪</span> / 章鱼噼的原罪
+### <span lang="ja">タコピーの原罪</span> / 章鱼噼的原罪
 
 <a href="https://bgm.tv/subject/527620">Bangumi</a> 6.91 / Tascota 7.5
 
@@ -113,7 +113,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">銀河特急 ミルキー☆サブウェイ</span> / 银河特急 银河☆地铁
+### <span lang="ja">銀河特急 ミルキー☆サブウェイ</span> / 银河特急 银河☆地铁
 
 <a href="https://bgm.tv/subject/545328">Bangumi</a> 7.40 / Tascota 7.5
 
@@ -131,7 +131,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）</span> / 我怎么可能成为你的恋人，绝对不行！ (※不是不可能！？)
+### <span lang="ja">わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）</span> / 我怎么可能成为你的恋人，绝对不行！ (※不是不可能！？)
 
 <a href="https://bgm.tv/subject/524707">Bangumi</a> 7.42 / Tascota 7.5
 
@@ -153,9 +153,9 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-# Tier B
+## Tier B
 
-## <span lang="ja">ぷにるはかわいいスライム 第2期</span> / 噗妮露是可爱史莱姆 第二季
+### <span lang="ja">ぷにるはかわいいスライム 第2期</span> / 噗妮露是可爱史莱姆 第二季
 
 <a href="https://bgm.tv/subject/530115">Bangumi</a> 7.42 / Tascota 7.0
 
@@ -175,7 +175,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">CITY THE ANIMATION</span> / 小城日常
+### <span lang="ja">CITY THE ANIMATION</span> / 小城日常
 
 <a href="https://bgm.tv/subject/514358">Bangumi</a> 7.53 / Tascota 7.0
 
@@ -199,7 +199,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">バッドガール</span> / 坏女孩
+### <span lang="ja">バッドガール</span> / 坏女孩
 
 <a href="https://bgm.tv/subject/501614">Bangumi</a> 6.76 / Tascota 6.5
 
@@ -219,7 +219,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">ゲーセン少女と異文化交流</span> / 与游戏中心的少女异文化交流的故事
+### <span lang="ja">ゲーセン少女と異文化交流</span> / 与游戏中心的少女异文化交流的故事
 
 <a href="https://bgm.tv/subject/510256">Bangumi</a> 6.53 / Tascota 6.5
 
@@ -241,9 +241,9 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-# Tier C
+## Tier C
 
-## <span lang="ja">Turkey!</span> / 保龄球少女！
+### <span lang="ja">Turkey!</span> / 保龄球少女！
 
 <a href="https://bgm.tv/subject/413567">Bangumi</a> 4.54 / Tascota 3.5
 
@@ -263,7 +263,7 @@ JK 唠嗑这块果然是花田老师的舒适区，一整集一整集的纯聊�
 
 <br>
 
-## <span lang="ja">神椿市建設中。</span> / 神椿市建设中。
+### <span lang="ja">神椿市建設中。</span> / 神椿市建设中。
 
 <a href="https://bgm.tv/subject/475032">Bangumi</a> 3.23 / Tascota 2.5
 

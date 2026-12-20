@@ -17,9 +17,9 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-# Tier S
+## Tier S
 
-## <span lang="ja">メダリスト</span> / 金牌得主
+### <span lang="ja">メダリスト</span> / 金牌得主
 
 <a href="https://bgm.tv/subject/430699">Bangumi</a> 8.00 / Tascota 8.0
 
@@ -45,13 +45,13 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-# Tier A
+## Tier A
 
 这个季度有太多我认为被严重低估的作品了。
 
 <br>
 
-## <span lang="ja">沖縄で好きになった子が方言すぎてツラすぎる</span> / 在冲绳喜欢上的女孩方言讲得太过令人困扰
+### <span lang="ja">沖縄で好きになった子が方言すぎてツラすぎる</span> / 在冲绳喜欢上的女孩方言讲得太过令人困扰
 
 <a href="https://bgm.tv/subject/443930">Bangumi</a> 7.00 / Tascota 7.5
 
@@ -73,7 +73,7 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-## <span lang="ja">花は咲く、修羅の如く</span> / 群花绽放，彷如修罗
+### <span lang="ja">花は咲く、修羅の如く</span> / 群花绽放，彷如修罗
 
 <a href="https://bgm.tv/subject/498934">Bangumi</a> 6.58 / Tascota 7.0
 
@@ -97,7 +97,7 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-## <span lang="ja">空色ユーティリティ</span> / 一杆青空
+### <span lang="ja">空色ユーティリティ</span> / 一杆青空
 
 <a href="https://bgm.tv/subject/479788">Bangumi</a> 6.78 / Tascota 7.0
 
@@ -121,9 +121,9 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-# Tier B
+## Tier B
 
-## <span lang="ja">Re\:ゼロから始める異世界生活 3rd season 反擊編</span> / Re\:从零开始的异世界生活 第三季 反击篇
+### <span lang="ja">Re\:ゼロから始める異世界生活 3rd season 反擊編</span> / Re\:从零开始的异世界生活 第三季 反击篇
 
 <a href="https://bgm.tv/subject/510728">Bangumi</a> 6.97 / Tascota 6.0
 
@@ -145,9 +145,9 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-# Tier C
+## Tier C
 
-## <span lang="ja">もめんたりー・リリィ</span> / 刹那之花
+### <span lang="ja">もめんたりー・リリィ</span> / 刹那之花
 
 <a href="https://bgm.tv/subject/491915">Bangumi</a> 4.41 / Tascota 4.0
 
@@ -167,7 +167,7 @@ Bangumi 标的完成数早就突破了一千，也认真地当 otaku 好几年�
 
 <br>
 
-## <span lang="ja">BanG Dream! Ave Mujica</span> / 颂乐人偶
+### <span lang="ja">BanG Dream! Ave Mujica</span> / 颂乐人偶
 
 <a href="https://bgm.tv/subject/454684">Bangumi</a> 4.12 / Tascota 3.5
 

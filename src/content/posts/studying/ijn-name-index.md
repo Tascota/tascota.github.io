@@ -72,7 +72,7 @@ license:
 
 <section id="destroyer-a-prologue" lang="zh-CN">
 
-# 一级驱逐舰
+## 一级驱逐舰
 
 一级驱逐舰使用天气来进行命名。
 
@@ -86,7 +86,7 @@ license:
 
 <br>
 
-## 天
+### 天
 
 <ul>
 
@@ -104,7 +104,7 @@ license:
 
 <br>
 
-## 雨
+### 雨
 
 <ul>
 
@@ -130,7 +130,7 @@ license:
 
 <br>
 
-## 風
+### 風
 
 <ul>
 
@@ -244,7 +244,7 @@ license:
 
 <br>
 
-## 季節
+### 季節
 
 <ul>
 
@@ -260,7 +260,7 @@ license:
 
 <br>
 
-## 雲
+### 雲
 
 <ul>
 
@@ -306,7 +306,7 @@ license:
 
 <br>
 
-## 霧
+### 霧
 
 <ul>
 
@@ -330,7 +330,7 @@ license:
 
 <br>
 
-## 声
+### 声
 
 <ul>
 
@@ -342,7 +342,7 @@ license:
 
 <br>
 
-## 潮
+### 潮
 
 <ul>
 
@@ -376,7 +376,7 @@ license:
 
 <br>
 
-## 霜
+### 霜
 
 <ul>
 
@@ -394,7 +394,7 @@ license:
 
 <br>
 
-## 月
+### 月
 
 <ul>
 
@@ -462,7 +462,7 @@ license:
 
 <br>
 
-## 露
+### 露
 
 <ul>
 
@@ -474,7 +474,7 @@ license:
 
 <br>
 
-## 凪
+### 凪
 
 <ul>
 
@@ -486,7 +486,7 @@ license:
 
 <br>
 
-## 波
+### 波
 
 <ul>
 
@@ -528,7 +528,7 @@ license:
 
 <br>
 
-## 光
+### 光
 
 <ul>
 
@@ -552,7 +552,7 @@ license:
 
 <br>
 
-## 雪
+### 雪
 
 <ul>
 
@@ -568,7 +568,7 @@ license:
 
 <br>
 
-## 他
+### 他
 
 <ul>
 
@@ -588,7 +588,7 @@ license:
 
 <section id="destroyer-b-prologue" lang="zh-CN">
 
-# 二级驱逐舰
+## 二级驱逐舰
 
 使用草木等的名字命名。使用草木等的名字命名，但是为一级驱逐舰的松型也包含在这里。
 
@@ -796,7 +796,7 @@ license:
 
 <section id="torpedo-prologue" lang="zh-CN">
 
-# 水雷艇
+## 水雷艇
 
 只有一级水雷艇才有特殊的命名，其他级别的都使用数字命名。
 
@@ -866,7 +866,7 @@ license:
 
 <section id="cruiser-prologue" lang="zh-CN">
 
-# 巡洋舰
+## 巡洋舰
 
 轻巡洋舰使用河流名命名，重巡洋舰使用山名进行命名。
 
@@ -880,7 +880,7 @@ license:
 
 <br>
 
-## 河流名（轻巡洋舰）
+### 河流名（轻巡洋舰）
 
 <ul>
 
@@ -968,7 +968,7 @@ license:
 
 <br>
 
-## 山名（重巡洋舰）
+### 山名（重巡洋舰）
 
 <ul>
 
@@ -1054,7 +1054,7 @@ license:
 
 <br>
 
-## 其他地名
+### 其他地名
 
 <ul>
 
@@ -1112,7 +1112,7 @@ license:
 
 <br>
 
-## 其他
+### 其他
 
 <ul>
 
@@ -1138,7 +1138,7 @@ license:
 
 <section id="aircraft-carrier-prologue" lang="zh-CN">
 
-# 航空母舰
+## 航空母舰
 
 航空母舰使用祥瑞名来命名，后期也有用山名的。
 
@@ -1150,7 +1150,7 @@ license:
 
 <br>
 
-## 祥瑞名
+### 祥瑞名
 
 <ul>
 
@@ -1196,7 +1196,7 @@ license:
 
 <br>
 
-## 其他
+### 其他
 
 <ul>
 
@@ -1246,7 +1246,7 @@ license:
 
 <section id="battleship-prologue" lang="zh-CN">
 
-# 战列舰
+## 战列舰
 
 战列舰使用令制国名来命名。
 
@@ -1256,7 +1256,7 @@ license:
 
 <br>
 
-## 令制国名
+### 令制国名
 
 <ul>
 
@@ -1312,7 +1312,7 @@ license:
 
 <br>
 
-## 山名
+### 山名
 
 <p lang="zh-CN">金刚型为原来的战列巡洋舰。</p>
 
@@ -1334,7 +1334,7 @@ license:
 
 <br>
 
-## 其他
+### 其他
 
 <ul>
 
@@ -1372,7 +1372,7 @@ license:
 
 <section id="escort-prologue" lang="zh-CN">
 
-# 海防舰
+## 海防舰
 
 海防舰使用岛名命名。此篇不再列入后来转用作海防舰的其他类型军舰。
 
@@ -1568,7 +1568,7 @@ license:
 
 <br>
 
-## 其他
+### 其他
 
 <ul>
 
@@ -1588,7 +1588,7 @@ license:
 
 <section id="others-prologue" lang="zh-CN">
 
-# 其他
+## 其他
 
 下面直接列出其他舰种的舰船命名，其多数都没有太大规律。
 
@@ -1600,7 +1600,7 @@ license:
 
 <section id="gunboat">
 
-## 炮舰
+### 炮舰
 
 <ul>
 
@@ -1654,7 +1654,7 @@ license:
 
 <section id="river-gunboat">
 
-## 内河炮舰
+### 内河炮舰
 
 <ul>
 

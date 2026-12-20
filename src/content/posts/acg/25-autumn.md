@@ -21,9 +21,9 @@ license:
 
 <br>
 
-# Tier A
+## Tier A
 
-## <span lang="ja">SPY×FAMILY Season 3</span> / 间谍过家家 第三季
+### <span lang="ja">SPY×FAMILY Season 3</span> / 间谍过家家 第三季
 
 <a href="https://bgm.tv/subject/498378">Bangumi</a> 7.36 / Tascota 7.0
 
@@ -43,9 +43,9 @@ license:
 
 <br>
 
-# Tier B
+## Tier B
 
-## <span lang="ja">ウマ娘 シンデレラグレイ 第2クール</span> / 赛马娘 芦毛灰姑娘 第二部分
+### <span lang="ja">ウマ娘 シンデレラグレイ 第2クール</span> / 赛马娘 芦毛灰姑娘 第二部分
 
 <a href="https://bgm.tv/subject/530377">Bangumi</a> 6.73 / Tascota 6.5
 
@@ -65,7 +65,7 @@ license:
 
 <br>
 
-## <span lang="ja">私を喰べたい、ひとでなし</span> / 对我垂涎欲滴的非人少女
+### <span lang="ja">私を喰べたい、ひとでなし</span> / 对我垂涎欲滴的非人少女
 
 <a href="https://bgm.tv/subject/520842">Bangumi</a> 6.72 / Tascota 6.5
 
@@ -97,9 +97,9 @@ license:
 
 <br>
 
-# Tier C
+## Tier C
 
-## <span lang="ja">終末ツーリング</span> / 末世二轮之旅
+### <span lang="ja">終末ツーリング</span> / 末世二轮之旅
 
 <a href="https://bgm.tv/subject/539395">Bangumi</a> 6.05 / Tascota 6.0
 

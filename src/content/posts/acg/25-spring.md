@@ -27,9 +27,9 @@ license:
 
 <br>
 
-# 泡面番
+## 泡面番
 
-## <span lang="ja">リコリス・リコイル Friends are thieves of time.</span> / 莉可丽丝 友谊是时间的窃贼
+### <span lang="ja">リコリス・リコイル Friends are thieves of time.</span> / 莉可丽丝 友谊是时间的窃贼
 
 <a href="https://bgm.tv/subject/504950">Bangumi</a> 7.12 / Tascota 7.5
 
@@ -51,7 +51,7 @@ license:
 
 <br>
 
-## <span lang="ja">うまゆる ぷりてぃ～ぐれい</span> / 马娘摇曳 Pretty Gray
+### <span lang="ja">うまゆる ぷりてぃ～ぐれい</span> / 马娘摇曳 Pretty Gray
 
 <a href="https://bgm.tv/subject/555332">Bangumi</a> 5.75 / Tascota 5.5
 
@@ -65,9 +65,9 @@ license:
 
 <br>
 
-# Tier S
+## Tier S
 
-## <span lang="ja">アポカリプスホテル</span> / 末日后酒店
+### <span lang="ja">アポカリプスホテル</span> / 末日后酒店
 
 <a href="https://bgm.tv/subject/509986">Bangumi</a> 8.22 / Tascota 8.5
 
@@ -91,7 +91,7 @@ license:
 
 <br>
 
-## <span lang="ja">日々は過ぎれど飯うまし</span> / 时光流逝，饭菜依旧美味
+### <span lang="ja">日々は過ぎれど飯うまし</span> / 时光流逝，饭菜依旧美味
 
 <a href="https://bgm.tv/subject/531159">Bangumi</a> 7.72 / Tascota 8.0
 
@@ -115,9 +115,9 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-# Tier A
+## Tier A
 
-## <span lang="ja">mono</span> / mono 女孩
+### <span lang="ja">mono</span> / mono 女孩
 
 <a href="https://bgm.tv/subject/485936">Bangumi</a> 7.24 / Tascota 7.5
 
@@ -143,7 +143,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">忍者と殺し屋のふたりぐらし</span> / 忍者与杀手二人组的日常生活
+### <span lang="ja">忍者と殺し屋のふたりぐらし</span> / 忍者与杀手二人组的日常生活
 
 <a href="https://bgm.tv/subject/491569">Bangumi</a> 7.26 / Tascota 7.5
 
@@ -165,7 +165,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">ウマ娘 シンデレラグレイ</span> / 赛马娘 芦毛灰姑娘
+### <span lang="ja">ウマ娘 シンデレラグレイ</span> / 赛马娘 芦毛灰姑娘
 
 <a href="https://bgm.tv/subject/509297">Bangumi</a> 7.63 / Tascota 7.5
 
@@ -185,9 +185,9 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-# Tier B
+## Tier B
 
-## <span lang="ja">小市民シリーズ 第2期</span> / 小市民系列 第二季
+### <span lang="ja">小市民シリーズ 第2期</span> / 小市民系列 第二季
 
 <a href="https://bgm.tv/subject/513018">Bangumi</a> 7.30 / Tascota 7.0
 
@@ -205,7 +205,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">機動戦士Gundam GQuuuuuuX</span> / 机动战士高达 GQuuuuuuX
+### <span lang="ja">機動戦士Gundam GQuuuuuuX</span> / 机动战士高达 GQuuuuuuX
 
 <a href="https://bgm.tv/subject/526816">Bangumi</a> 6.23 / Tascota 6.5
 
@@ -247,7 +247,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">前橋ウィッチーズ</span> / 前桥魔女
+### <span lang="ja">前橋ウィッチーズ</span> / 前桥魔女
 
 <a href="https://bgm.tv/subject/511207">Bangumi</a> 7.24 / Tascota 6.5
 
@@ -267,9 +267,9 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-# Tier C
+## Tier C
 
-## <span lang="ja">ざつ旅-That's Journey-</span> / 随兴旅-That’s Journey-
+### <span lang="ja">ざつ旅-That's Journey-</span> / 随兴旅-That’s Journey-
 
 <a href="https://bgm.tv/subject/437593">Bangumi</a> 6.15 / Tascota 6.0
 
@@ -289,7 +289,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">ロックは淑女の嗜みでして</span> / 摇滚乃是淑女的爱好
+### <span lang="ja">ロックは淑女の嗜みでして</span> / 摇滚乃是淑女的爱好
 
 <a href="https://bgm.tv/subject/504678">Bangumi</a> 6.26 / Tascota 6.0
 
@@ -311,7 +311,7 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-## <span lang="ja">ある魔女が死ぬまで</span> / 直至魔女消逝
+### <span lang="ja">ある魔女が死ぬまで</span> / 直至魔女消逝
 
 <a href="https://bgm.tv/subject/501702">Bangumi</a> 5.73 / Tascota 5.5
 
@@ -329,9 +329,9 @@ PA 饭将会成为新时代萌豚动漫的标杆！
 
 <br>
 
-# Tier D
+## Tier D
 
-## <span lang="ja">男女の友情は成立する？（いや、しないっ!!）</span> / 男女之间的友情存在吗？（不，不存在!!）
+### <span lang="ja">男女の友情は成立する？（いや、しないっ!!）</span> / 男女之间的友情存在吗？（不，不存在!!）
 
 <a href="https://bgm.tv/subject/395493">Bangumi</a> 5.02 / Tascota 5.0
 

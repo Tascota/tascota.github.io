@@ -15,9 +15,9 @@ license:
 
 <br>
 
-# Tier A
+## Tier A
 
-## Re\:ゼロから始める異世界生活 4th season 喪失編 / Re\: 从零开始的异世界生活 第四季 丧失篇
+### Re\:ゼロから始める異世界生活 4th season 喪失編 / Re\: 从零开始的异世界生活 第四季 丧失篇
 
 Bangumi 7.74 / Tascota 8.0
 
@@ -39,9 +39,9 @@ Bangumi 7.74 / Tascota 8.0
 
 <br>
 
-# Tier B
+## Tier B
 
-## 上伊那ぼたん、酔へる姿は百合の花 / 上伊那牡丹，酒醉身姿似百合花般
+### 上伊那ぼたん、酔へる姿は百合の花 / 上伊那牡丹，酒醉身姿似百合花般
 
 Bangumi 7.17 / Tascota 7.5
 
@@ -69,9 +69,9 @@ Bangumi 7.17 / Tascota 7.5
 
 <br>
 
-# Tier C
+## Tier C
 
-## 一畳間まんきつ暮らし！ / 一叠间漫画咖啡屋生活！
+### 一畳間まんきつ暮らし！ / 一叠间漫画咖啡屋生活！
 
 Bangumi 6.05 / Tascota 5.5
 
@@ -89,7 +89,7 @@ Bangumi 6.05 / Tascota 5.5
 
 <br>
 
-## NEEDY GIRL OVERDOSE / 主播女孩重度依赖
+### NEEDY GIRL OVERDOSE / 主播女孩重度依赖
 
 Bangumi 4.73 / Tascota 5.0
 

@@ -8,9 +8,9 @@ draft: false
 
 > 本文是为本校动漫社吐槽社活而写的提纲一类。
 
-# 好评如潮组
+## 好评如潮组
 
-## <span lang="ja">負けヒロインが多すぎる！</span> / 败犬女主太多了！
+### <span lang="ja">負けヒロインが多すぎる！</span> / 败犬女主太多了！
 
 <a href="https://bgm.tv/subject/464376">Bangumi</a> 8.03 / Tascota 8.0
 
@@ -20,7 +20,7 @@ draft: false
 
 <br>
 
-## <span lang="ja">【推しの子】 第2期</span> / 【我推的孩子】 第二季
+### <span lang="ja">【推しの子】 第2期</span> / 【我推的孩子】 第二季
 
 <a href="https://bgm.tv/subject/443428">Bangumi</a> 7.38 / Tascota 7.0
 
@@ -28,9 +28,9 @@ draft: false
 
 <br>
 
-# 出人意料组
+## 出人意料组
 
-## <span lang="ja">真夜中ぱんチ</span> / 深夜冲击
+### <span lang="ja">真夜中ぱんチ</span> / 深夜冲击
 
 <a href="https://bgm.tv/subject/477207">Bangumi</a> 7.38 / Tascota 7.5
 
@@ -50,7 +50,7 @@ Mayopan 总体上看很像上上个季度的《水母》。同样是做 Youtuber
 
 <br>
 
-## <span lang="ja">義妹生活</span> / 义妹生活
+### <span lang="ja">義妹生活</span> / 义妹生活
 
 <a href="https://bgm.tv/subject/393037">Bangumi</a> 7.27 / Tascota 7.5
 
@@ -64,7 +64,7 @@ Mayopan 总体上看很像上上个季度的《水母》。同样是做 Youtuber
 
 <br>
 
-## <span lang="ja">先輩はおとこのこ</span> / 前辈是男孩子
+### <span lang="ja">先輩はおとこのこ</span> / 前辈是男孩子
 
 <a href="https://bgm.tv/subject/425988">Bangumi</a> 6.40 / Tascota 6.0
 
@@ -80,9 +80,9 @@ Mayopan 总体上看很像上上个季度的《水母》。同样是做 Youtuber
 
 <br>
 
-# 令人感叹组
+## 令人感叹组
 
-## ATRI -My Dear Moments- / 亚托莉 -我挚爱的时光-
+### ATRI -My Dear Moments- / 亚托莉 -我挚爱的时光-
 
 <a href="https://bgm.tv/subject/397604">Bangumi</a> 6.28 / Tascota 6.5
 
@@ -98,7 +98,7 @@ Atri 动画最大的问题来自场外，出在原作党上。从来没有哪一
 
 <br>
 
-## <span lang="ja">小市民シリーズ</span> / 小市民系列
+### <span lang="ja">小市民シリーズ</span> / 小市民系列
 
 <a href="https://bgm.tv/subject/474906">Bangumi</a> 6.16 / Tascota 5.5
 
@@ -108,7 +108,7 @@ Atri 动画最大的问题来自场外，出在原作党上。从来没有哪一
 
 <br>
 
-## <span lang="ja">ダンジョンの中のひと</span> / 地下城里的人们
+### <span lang="ja">ダンジョンの中のひと</span> / 地下城里的人们
 
 <a href="https://bgm.tv/subject/450586">Bangumi</a> 6.52 / Tascota 6.5
 
@@ -118,7 +118,7 @@ Belle 由铃代纱弓配音，稍稍可以代餐 Nijika。
 
 <br>
 
-## <span lang="ja">時々ボソッとロシア語でデレる隣のアーリャさん</span> / 不时轻声地以俄语遮羞的邻座艾莉同学
+### <span lang="ja">時々ボソッとロシア語でデレる隣のアーリャさん</span> / 不时轻声地以俄语遮羞的邻座艾莉同学
 
 <a href="https://bgm.tv/subject/424883">Bangumi</a> 5.75 / Tascota Ø
 
@@ -128,9 +128,9 @@ Belle 由铃代纱弓配音，稍稍可以代餐 Nijika。
 
 <br>
 
-# 狠狠批斗组
+## 狠狠批斗组
 
-## <span lang="ja">しかのこのこのここしたんたん</span> / 鹿乃子乃子乃子虎视眈眈
+### <span lang="ja">しかのこのこのここしたんたん</span> / 鹿乃子乃子乃子虎视眈眈
 
 <a href="https://bgm.tv/subject/484761">Bangumi</a> 5.36 / Tascota 4.5
 
@@ -142,7 +142,7 @@ Belle 由铃代纱弓配音，稍稍可以代餐 Nijika。
 
 <br>
 
-## <span lang="ja">菜なれ花なれ</span> / 亦叶亦花
+### <span lang="ja">菜なれ花なれ</span> / 亦叶亦花
 
 <a href="https://bgm.tv/subject/464561">Bangumi</a> 5.23 / Tascota 4.0
 

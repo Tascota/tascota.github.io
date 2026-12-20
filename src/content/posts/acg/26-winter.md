@@ -17,9 +17,9 @@ license:
 
 <br>
 
-# Tier S
+## Tier S
 
-## <span lang="ja">違国日記</span> / 异国日记
+### <span lang="ja">違国日記</span> / 异国日记
 
 <a href="https://bgm.tv/subject/493016">Bangumi</a> 8.39 / Tascota 8.5
 
@@ -71,7 +71,7 @@ Asa 已经很幸运了。她周遭的人们都爱着她。而更加珍贵的是�
 
 <br>
 
-## <span lang="ja">超かぐや姫！</span> / 超时空辉夜姬！
+### <span lang="ja">超かぐや姫！</span> / 超时空辉夜姬！
 
 <a href="https://bgm.tv/subject/604826">Bangumi</a> 8.09 / Tascota 8.5
 
@@ -113,9 +113,9 @@ Asa 已经很幸运了。她周遭的人们都爱着她。而更加珍贵的是�
 
 <br>
 
-# Tier A
+## Tier A
 
-## <span lang="ja">メダリスト 第2期</span> / 金牌得主 第二季
+### <span lang="ja">メダリスト 第2期</span> / 金牌得主 第二季
 
 <a href="https://bgm.tv/subject/548818">Bangumi</a> 7.74 / Tascota 8.0
 
@@ -135,7 +135,7 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-## <span lang="ja">葬送のフリーレン 第2期</span> / 葬送的芙莉莲 第二季
+### <span lang="ja">葬送のフリーレン 第2期</span> / 葬送的芙莉莲 第二季
 
 <a href="https://bgm.tv/subject/515759">Bangumi</a> 7.52 / Tascota 7.5
 
@@ -155,7 +155,7 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-## <span lang="ja">姫様“拷問”の時間です 第2期</span> / 公主大人“拷问”的时间到了 第二季
+### <span lang="ja">姫様“拷問”の時間です 第2期</span> / 公主大人“拷问”的时间到了 第二季
 
 <a href="https://bgm.tv/subject/486763">Bangumi</a> 7.33 / Tascota 7.5
 
@@ -175,9 +175,9 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-# Tier B
+## Tier B
 
-## <span lang="ja">わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）〜ネクストシャイン！〜</span> / 我们不可能成为恋人！绝对不行。 (※似乎可行？) 〜再次闪耀！〜
+### <span lang="ja">わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）〜ネクストシャイン！〜</span> / 我们不可能成为恋人！绝对不行。 (※似乎可行？) 〜再次闪耀！〜
 
 <a href="https://bgm.tv/subject/587454">Bangumi</a> 7.33 / Tascota 7.0
 
@@ -193,7 +193,7 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-## <span lang="ja">【推しの子】 第3期</span> / 【我推的孩子】 第三季
+### <span lang="ja">【推しの子】 第3期</span> / 【我推的孩子】 第三季
 
 <a href="https://bgm.tv/subject/517054">Bangumi</a> 7.22 / Tascota 7.0
 
@@ -215,7 +215,7 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-## <span lang="ja">エヴァンゲリオン放送30周年記念特別興行</span> / 《新世纪福音战士》30周年纪念特别放映
+### <span lang="ja">エヴァンゲリオン放送30周年記念特別興行</span> / 《新世纪福音战士》30周年纪念特别放映
 
 <a href="https://bgm.tv/subject/616383">Bangumi</a> 6.99 / Tascota 7.0
 
@@ -223,9 +223,9 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-# Tier C
+## Tier C
 
-## <span lang="ja">アンドロイドは経験人数に入りますか？？</span> / 和机器人啪啪啪能算在经验次数里吗？？
+### <span lang="ja">アンドロイドは経験人数に入りますか？？</span> / 和机器人啪啪啪能算在经验次数里吗？？
 
 <a href="https://bgm.tv/subject/558296">Bangumi</a> 5.86 / Tascota 5.5
 
@@ -239,7 +239,7 @@ Yuuna 酱很帅气也很可爱。
 
 <br>
 
-## <span lang="ja">学園アイドルマスター Story of Re;IRIS</span> / 学园偶像大师 Story of Re;IRIS
+### <span lang="ja">学園アイドルマスター Story of Re;IRIS</span> / 学园偶像大师 Story of Re;IRIS
 
 <a href="https://bgm.tv/subject/618795">Bangumi</a> 5.91 / Tascota 5.5
 
