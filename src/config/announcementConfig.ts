@@ -8,8 +8,8 @@ import { withUserConfig } from "../utils/config-overlay.ts";
 export const announcementConfig: AnnouncementConfig = withUserConfig(
 	"announcement",
 	{
-		title: "v3.0.2 - 2026-12-15", // 公告标题，填空使用 i18n 字符串 Key.announcement
-		content: "增加了一篇文章。修正了伊哈托布语本地化内容中的笔误及语法错误。", // 公告内容
+		title: "v3.0.3 - 2026-12-20", // 公告标题，填空使用 i18n 字符串 Key.announcement
+		content: "添加了一篇新博文，并调整了一些博文的格式。", // 公告内容
 		closable: false, // 允许用户关闭公告
 		link: {
 			enable: true, // 启用链接
